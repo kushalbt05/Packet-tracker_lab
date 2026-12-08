@@ -6,14 +6,14 @@ A collection of eight Cisco Packet Tracer practice projects covering IP addressi
 
 | # | Lab | Project file | Main learning goal |
 |---:|---|---|---|
-| 01 | DHCP | `01-dhcp/DHCP_LAB.pkt` | Automatically assign IP configuration to clients |
-| 02 | Telnet | `02-telnet/TELNET_LAB.pkt` | Remotely access a Cisco device through VTY lines |
-| 03 | NTP | `03-ntp/NTP_LAB.pkt` | Synchronize network-device clocks with a time source |
-| 04 | Printer sharing | `04-printer-sharing/PRINTER-SHARING_LAB.pkt` | Connect clients to a network printer and test reachability |
-| 05 | TFTP | `05-tftp/TFTP_LAB.pkt` | Transfer or back up network-device files using TFTP |
-| 06 | Static routing | `06-static-routing/STATIC ROUTING 2.pkt` | Configure routes manually so networks behind different routers can communicate |
-| 07 | Subnetting — `18` | `07-subnetting-18/lab_subnetting-18.pkt` | Practice subnet calculations; the filename may indicate a `/18` prefix exercise |
-| 08 | Subnetting — `26` | `08-subnetting-26/lab_subnetting-26.pkt` | Practice subnet calculations; the filename may indicate a `/26` prefix exercise |
+| 01 | DHCP | `Packet_Tracer_Labs/01-dhcp/DHCP_LAB.pkt` | Automatically assign IP configuration to clients |
+| 02 | Telnet | `Packet_Tracer_Labs/02-telnet/TELNET_LAB.pkt` | Remotely access a Cisco device through VTY lines |
+| 03 | NTP | `Packet_Tracer_Labs/03-ntp/NTP_LAB.pkt` | Synchronize network-device clocks with a time source |
+| 04 | Printer sharing | `Packet_Tracer_Labs/04-printer-sharing/PRINTER-SHARING_LAB.pkt` | Connect clients to a network printer and test reachability |
+| 05 | TFTP | `Packet_Tracer_Labs/05-tftp/TFTP_LAB.pkt` | Transfer or back up network-device files using TFTP |
+| 06 | Static routing | `Packet_Tracer_Labs/06-static-routing/STATIC ROUTING.pkt` | Configure routes manually so networks behind different routers can communicate |
+| 07 | Subnetting — `18` | `Packet_Tracer_Labs/07-subnetting/lab_subnetting-18.pkt` | Practice subnet calculations; the filename may indicate a `/18` prefix exercise |
+| 08 | Subnetting — `26` | `Packet_Tracer_Labs/07-subnetting/lab_subnetting-26.pkt` | Practice subnet calculations; the filename may indicate a `/26` prefix exercise |
 
 > **Topology and addressing note:** `.pkt` files are native Packet Tracer project files. Their internal topology, notes, device interfaces, and address tables could not be independently extracted as readable text in this environment. Therefore, this guide does not pretend to know the exact routers, interfaces, IP addresses, or completed simulation results in the uploaded projects. Check the labels and instructions inside each file before applying commands. The `/18` and `/26` descriptions above are based on the filenames; confirm that these are the intended prefix lengths in Packet Tracer.
 
@@ -36,7 +36,7 @@ A collection of eight Cisco Packet Tracer practice projects covering IP addressi
 
 ## Lab 01 — DHCP
 
-**Project file:** `01-dhcp/DHCP_LAB.pkt`
+**Project file:** `Packet_Tracer_Labs/01-dhcp/DHCP_LAB.pkt`
 
 ### Objective
 
@@ -87,7 +87,7 @@ Change the sample interface, network, gateway, and excluded range to match the p
 
 ## Lab 02 — Telnet remote access
 
-**Project file:** `02-telnet/TELNET_LAB.pkt`
+**Project file:** `Packet_Tracer_Labs/02-telnet/TELNET_LAB.pkt`
 
 ### Objective
 
@@ -134,7 +134,7 @@ If it fails, check addressing, reachability, VTY password and `login`, and wheth
 
 ## Lab 03 — NTP time synchronization
 
-**Project file:** `03-ntp/NTP_LAB.pkt`
+**Project file:** `Packet_Tracer_Labs/03-ntp/NTP_LAB.pkt`
 
 ### Objective
 
@@ -177,7 +177,7 @@ On other devices, configure `ntp server <ROUTER-IP>` using that router's reachab
 
 ## Lab 04 — Printer sharing
 
-**Project file:** `04-printer-sharing/PRINTER-SHARING_LAB.pkt`
+**Project file:** `Packet_Tracer_Labs/04-printer-sharing/PRINTER-SHARING_LAB.pkt`
 
 ### Objective
 
@@ -201,7 +201,7 @@ Connect a network printer and client devices to the LAN, then verify the printer
 
 ## Lab 05 — TFTP file transfer / configuration backup
 
-**Project file:** `05-tftp/TFTP_LAB.pkt`
+**Project file:** `Packet_Tracer_Labs/05-tftp/TFTP_LAB.pkt`
 
 ### Objective
 
@@ -237,7 +237,7 @@ Check the Server-PT TFTP service/file list, if provided by the Packet Tracer ver
 
 ## Lab 06 — Static routing
 
-**Project file:** `06-static-routing/STATIC ROUTING 2.pkt`
+**Project file:** `Packet_Tracer_Labs/06-static-routing/STATIC ROUTING.pkt`
 
 ### Objective
 
@@ -283,7 +283,7 @@ The angle-bracket values are placeholders, not commands to enter literally. If t
 
 ## Lab 07 — Subnetting practice (`lab_subnetting-18.pkt`)
 
-**Project file:** `07-subnetting-18/lab_subnetting-18.pkt`
+**Project file:** `Packet_Tracer_Labs/07-subnetting/lab_subnetting-18.pkt`
 
 ### Objective
 
@@ -319,7 +319,7 @@ If the file includes configured devices, check that each IP address is paired wi
 
 ## Lab 08 — Subnetting practice (`lab_subnetting-26.pkt`)
 
-**Project file:** `08-subnetting-26/lab_subnetting-26.pkt`
+**Project file:** `Packet_Tracer_Labs/07-subnetting/lab_subnetting-26.pkt`
 
 ### Objective
 
@@ -381,3 +381,16 @@ Not every Packet Tracer end device supports the same CLI commands. On PCs, use *
 ## Validation note
 
 The `.pkt` files should be opened and tested in Cisco Packet Tracer before claiming that a lab is complete or that a command sequence matches its exact topology. This README provides objectives, reference syntax, calculation examples, and checks; it does not claim that unverified simulations have passed.
+
+## What I Learned
+
+- Configure DHCP services and verify client leases and gateway settings.
+- Set up remote device access with Telnet and understand why SSH is preferred for real networks.
+- Synchronize device clocks with NTP and transfer configuration files with TFTP.
+- Plan IPv4 subnets and configure static routes, including return paths between networks.
+- Connect shared LAN resources and troubleshoot reachability using interface, route, and ping checks.
+
+## Screenshots
+
+See [Screenshots](Screenshots/README.md) for the topology image folder. Add screenshots captured from Cisco Packet Tracer when viewing each project.
+
